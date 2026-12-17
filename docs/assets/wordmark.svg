@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 435 139" role="img" aria-label="mooki">
+  <g stroke="#72383D" fill="none" stroke-width="31" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 120V62m0 22c3-16 12-24 25-24 14 0 21 9 21 24v36m0-35c3-16 12-25 25-25 14 0 21 9 21 24v36"/>
+    <circle cx="175" cy="90" r="31"/>
+    <circle cx="273" cy="90" r="31"/>
+    <path d="M342 21v99m38-59-37 34m14-11 26 36M416 63v57"/>
+  </g>
+  <g transform="translate(415 20) rotate(-12)" fill="#72383D">
+    <rect x="-7" y="-19" width="14" height="38" rx="7"/>
+    <rect x="-7" y="-19" width="14" height="38" rx="7" transform="rotate(60)"/>
+    <rect x="-7" y="-19" width="14" height="38" rx="7" transform="rotate(120)"/>
+  </g>
+</svg>
