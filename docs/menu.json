@@ -32,7 +32,7 @@
             "fa": "اسپرسو سینگل",
             "en": "Single Espresso"
           },
-          "price": 110000,
+          "price": 145000,
           "available": null,
           "signature": false,
           "description": {
@@ -57,7 +57,7 @@
             "fa": "اسپرسو دبل",
             "en": "Double Espresso"
           },
-          "price": 130000,
+          "price": 175000,
           "available": null,
           "signature": false,
           "description": {
@@ -82,7 +82,7 @@
             "fa": "لته",
             "en": "Caffè Latte"
           },
-          "price": 255000,
+          "price": 300000,
           "available": null,
           "signature": false,
           "description": {
@@ -107,7 +107,7 @@
             "fa": "کورتادو",
             "en": "Cortado"
           },
-          "price": 225000,
+          "price": 250000,
           "available": null,
           "signature": false,
           "description": {
@@ -132,7 +132,7 @@
             "fa": "کارامل ماکیاتو",
             "en": "Caramel Macchiato"
           },
-          "price": 285000,
+          "price": 310000,
           "available": null,
           "signature": false,
           "description": {
@@ -159,7 +159,7 @@
             "fa": "موکا",
             "en": "Mocha"
           },
-          "price": 285000,
+          "price": 310000,
           "available": null,
           "signature": false,
           "description": {
@@ -186,7 +186,7 @@
             "fa": "لته فندق",
             "en": "Hazelnut Latte"
           },
-          "price": 285000,
+          "price": 310000,
           "available": null,
           "signature": false,
           "description": {
@@ -213,7 +213,7 @@
             "fa": "لته دارچین",
             "en": "Cinnamon Latte"
           },
-          "price": 290000,
+          "price": 305000,
           "available": null,
           "signature": false,
           "description": {
@@ -240,8 +240,8 @@
             "fa": "لته نارگیل",
             "en": "Coconut Latte"
           },
-          "price": 305000,
-          "available": false,
+          "price": 340000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "لته با عطر ملایم نارگیل.",
@@ -267,8 +267,8 @@
             "fa": "لته پسته",
             "en": "Pistachio Latte"
           },
-          "price": 310000,
-          "available": false,
+          "price": 355000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "طعم آجیلی پسته در یک لته گرم.",
@@ -294,7 +294,7 @@
             "fa": "آمریکانو",
             "en": "Americano"
           },
-          "price": 205000,
+          "price": 245000,
           "available": null,
           "signature": false,
           "description": {
@@ -344,7 +344,7 @@
             "fa": "قهوه فرانسه",
             "en": "French Coffee"
           },
-          "price": 235000,
+          "price": null,
           "available": null,
           "signature": false,
           "description": {
@@ -369,7 +369,7 @@
             "fa": "کاپوچینو",
             "en": "Cappuccino"
           },
-          "price": 240000,
+          "price": 295000,
           "available": null,
           "signature": false,
           "description": {
@@ -396,8 +396,8 @@
             "fa": "آفوگاتوی موکی",
             "en": "Mooki Affogato"
           },
-          "price": 300000,
-          "available": true,
+          "price": 385000,
+          "available": null,
           "signature": true,
           "description": {
             "fa": "اسپرسوی داغ روی بستنی وانیلی، با سس شکلات و پسته.",
@@ -435,8 +435,8 @@
             "fa": "آیس آمریکانو",
             "en": "Iced Americano"
           },
-          "price": 225000,
-          "available": true,
+          "price": 290000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "اسپرسو با آب خنک و یخ.",
@@ -462,8 +462,8 @@
             "fa": "تونیک اسپرسو",
             "en": "Espresso Tonic"
           },
-          "price": 250000,
-          "available": false,
+          "price": 315000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "اسپرسو با تلخی مرکباتی و حباب‌های تونیک.",
@@ -487,8 +487,8 @@
             "fa": "آیس لته",
             "en": "Iced Latte"
           },
-          "price": 295000,
-          "available": false,
+          "price": 335000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "اسپرسو و شیر سرد روی یخ.",
@@ -514,8 +514,8 @@
             "fa": "آیس کارامل",
             "en": "Iced Caramel"
           },
-          "price": 315000,
-          "available": false,
+          "price": 360000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "نوشیدنی خنک با طعم کارامل.",
@@ -539,8 +539,8 @@
             "fa": "آیس موکا",
             "en": "Iced Mocha"
           },
-          "price": 315000,
-          "available": false,
+          "price": 350000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "ترکیب سرد قهوه، شیر و شکلات.",
@@ -568,7 +568,7 @@
             "fa": "آیس نارگیل",
             "en": "Iced Coconut"
           },
-          "price": 340000,
+          "price": null,
           "available": false,
           "signature": false,
           "description": {
@@ -593,8 +593,8 @@
             "fa": "آیس فندق",
             "en": "Iced Hazelnut"
           },
-          "price": 320000,
-          "available": false,
+          "price": 340000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "طعم فندق در یک نوشیدنی خنک.",
@@ -618,8 +618,8 @@
             "fa": "آیس دارچین",
             "en": "Iced Cinnamon"
           },
-          "price": 320000,
-          "available": false,
+          "price": 340000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "عطر گرم دارچین در نوشیدنی یخی.",
@@ -643,8 +643,8 @@
             "fa": "آیس نعنا",
             "en": "Iced Mint"
           },
-          "price": 315000,
-          "available": false,
+          "price": 340000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "نوشیدنی یخی با عطر خنک نعنا.",
@@ -668,8 +668,8 @@
             "fa": "آیس چاکلت",
             "en": "Iced Chocolate"
           },
-          "price": 290000,
-          "available": false,
+          "price": 335000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "نوشیدنی شکلاتی روی یخ.",
@@ -703,7 +703,7 @@
             "fa": "هات چاکلت",
             "en": "Hot Chocolate"
           },
-          "price": 255000,
+          "price": 295000,
           "available": null,
           "signature": false,
           "description": {
@@ -726,7 +726,7 @@
             "fa": "چای ماسالا",
             "en": "Masala Chai"
           },
-          "price": 245000,
+          "price": 285000,
           "available": null,
           "signature": false,
           "description": {
@@ -751,7 +751,7 @@
             "fa": "چای کرک",
             "en": "Karak Chai"
           },
-          "price": 245000,
+          "price": 285000,
           "available": null,
           "signature": false,
           "description": {
@@ -778,8 +778,8 @@
             "fa": "شیر کاکائو",
             "en": "Cocoa Milk"
           },
-          "price": null,
-          "available": false,
+          "price": 245000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "شیر گرم با طعم ملایم کاکائو.",
@@ -803,8 +803,8 @@
             "fa": "شیر عسل دارچین",
             "en": "Honey Cinnamon Milk"
           },
-          "price": null,
-          "available": false,
+          "price": 245000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "شیر گرم با شیرینی عسل و عطر دارچین.",
@@ -830,8 +830,8 @@
             "fa": "شیر داغ",
             "en": "Hot Milk"
           },
-          "price": null,
-          "available": false,
+          "price": 165000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "یک فنجان شیر گرم ساده.",
@@ -863,7 +863,7 @@
             "fa": "موهیتو",
             "en": "Mojito"
           },
-          "price": 355000,
+          "price": null,
           "available": false,
           "signature": false,
           "description": {
@@ -888,7 +888,7 @@
             "fa": "لیموناد",
             "en": "Lemonade"
           },
-          "price": 335000,
+          "price": null,
           "available": false,
           "signature": false,
           "description": {
@@ -924,7 +924,7 @@
             "en": "Nutella Shake"
           },
           "price": null,
-          "available": false,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "شیک غلیظ با طعم شکلات و فندق نوتلا.",
@@ -947,7 +947,7 @@
             "en": "Classic Shake"
           },
           "price": null,
-          "available": false,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "شیک کلاسیک موکی با بافتی خامه‌ای.",
@@ -966,7 +966,7 @@
             "en": "Chocolate Shake"
           },
           "price": null,
-          "available": false,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "شکلات با ته‌مزه وانیل.",
@@ -991,7 +991,7 @@
             "en": "Vanilla Shake"
           },
           "price": null,
-          "available": false,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "شیک نرم و خنک با رایحه وانیل.",
@@ -1014,7 +1014,7 @@
             "en": "Nescafé Shake"
           },
           "price": null,
-          "available": false,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "شیک با عطر قهوه فوری.",
@@ -1037,7 +1037,7 @@
             "en": "Strawberry Shake"
           },
           "price": null,
-          "available": false,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "شیک میوه‌ای با طعم توت‌فرنگی.",
@@ -1066,11 +1066,11 @@
         {
           "id": "wet-cake",
           "name": {
-            "fa": "کیک شکلات خیس",
+            "fa": "کیک دبل چاکلت",
             "en": "Moist Chocolate Cake"
           },
-          "price": null,
-          "available": false,
+          "price": 280000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "کیک شکلاتی با بافتی مرطوب و نرم.",
@@ -1138,8 +1138,8 @@
             "fa": "تیرامیسو",
             "en": "Tiramisù"
           },
-          "price": null,
-          "available": false,
+          "price": 295000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "دسر لایه‌ای با عطر قهوه و کاکائو.",
@@ -1198,7 +1198,7 @@
             "fa": "چای ترش",
             "en": "Hibiscus Tea"
           },
-          "price": 245000,
+          "price": 225000,
           "available": null,
           "signature": false,
           "description": {
@@ -1221,7 +1221,7 @@
             "fa": "چای سبز",
             "en": "Green Tea"
           },
-          "price": 245000,
+          "price": 235000,
           "available": null,
           "signature": false,
           "description": {
@@ -1244,7 +1244,7 @@
             "fa": "گل گاوزبان",
             "en": "Borage Infusion"
           },
-          "price": 280000,
+          "price": 240000,
           "available": null,
           "signature": false,
           "description": {
@@ -1267,7 +1267,7 @@
             "fa": "به‌لیمو",
             "en": "Lemon Verbena"
           },
-          "price": 240000,
+          "price": 225000,
           "available": null,
           "signature": false,
           "description": {
@@ -1290,7 +1290,7 @@
             "fa": "دمنوش سرماخوردگی",
             "en": "Winter Infusion"
           },
-          "price": 270000,
+          "price": 260000,
           "available": null,
           "signature": false,
           "description": {
@@ -1366,8 +1366,8 @@
             "fa": "املت",
             "en": "Omelette"
           },
-          "price": 325000,
-          "available": false,
+          "price": 320000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "املت گرم برای شروع روز.",
@@ -1389,8 +1389,8 @@
             "fa": "نیمرو بیکن",
             "en": "Eggs & Bacon"
           },
-          "price": 365000,
-          "available": false,
+          "price": 430000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "نیمرو در کنار بیکن.",
@@ -1414,8 +1414,8 @@
             "fa": "نیمرو",
             "en": "Fried Eggs"
           },
-          "price": 220000,
-          "available": false,
+          "price": 180000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "نیمروی ساده و گرم.",
@@ -1437,8 +1437,8 @@
             "fa": "تست املت",
             "en": "Omelette Toast"
           },
-          "price": 360000,
-          "available": false,
+          "price": 465000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "املت روی نان تست.",
@@ -1462,8 +1462,8 @@
             "fa": "تست تخم‌مرغ و بیکن",
             "en": "Egg & Bacon Toast"
           },
-          "price": 415000,
-          "available": false,
+          "price": 465000,
+          "available": null,
           "signature": false,
           "description": {
             "fa": "ترکیب تخم‌مرغ و بیکن با نان برشته.",
@@ -1500,7 +1500,7 @@
             "en": "Banana Chocolate Croissant"
           },
           "price": null,
-          "available": false,
+          "available": true,
           "signature": false,
           "description": {
             "fa": "کروسان لایه‌لایه با موز و شکلات.",
@@ -1527,7 +1527,7 @@
             "en": "Turkey Croissant"
           },
           "price": null,
-          "available": false,
+          "available": true,
           "signature": false,
           "description": {
             "fa": "سینه بوقلمون و چدار سفید با کاهوی ترد و سس مخصوص.",
@@ -1558,7 +1558,7 @@
             "en": "Beef Bacon Toast"
           },
           "price": null,
-          "available": false,
+          "available": true,
           "signature": false,
           "description": {
             "fa": "بیکن گوشت با دو نوع پنیر و سس موکی در نان بریوش.",
@@ -1591,7 +1591,7 @@
             "en": "Turkey & Cheese Toast"
           },
           "price": null,
-          "available": false,
+          "available": true,
           "signature": false,
           "description": {
             "fa": "سینه بوقلمون با موزارلا و روکولا در نان بریوش.",
